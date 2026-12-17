@@ -18,7 +18,7 @@ Royal Coin (RYC) is an international blockchain project focused on digital payme
 - Consensus: Proof of Stake (PoS)
 - Technology: Cosmos SDK and CometBFT
 - Languages: English and Portuguese
-- Origin: Angola
+- Origin: Internacional 
 - Headquarters: To be determined
 
 ## Our Mission
